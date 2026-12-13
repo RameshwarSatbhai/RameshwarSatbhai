@@ -8,9 +8,29 @@
   --accent: #1D4ED8;
   --accent-soft: rgba(29, 78, 216, 0.06);
   --emerald: #059669;
+  --bar-bg: rgba(255, 255, 255, 0.96);
+  --crop-color: rgba(22, 22, 21, 0.22);
   --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+[data-theme="dark"] {
+  --desk-bg: #0D0E11;
+  --paper: #16181D;
+  --paper-tint: #1E2128;
+  --ink: #F3F4F6;
+  --muted: #9CA3AF;
+  --line: #2A2E37;
+  --accent: #60A5FA;
+  --accent-soft: rgba(96, 165, 250, 0.11);
+  --emerald: #34D399;
+  --bar-bg: rgba(22, 24, 29, 0.94);
+  --crop-color: rgba(243, 244, 246, 0.2);
+}
+
+html {
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 *,
@@ -118,14 +138,34 @@ button {
   position: absolute;
   width: 12px;
   height: 12px;
-  border-color: rgba(22, 22, 21, 0.22);
+  border-color: var(--crop-color);
   border-style: solid;
   pointer-events: none;
 }
-.crop-tl { top: 12px; left: 12px; border-width: 1px 0 0 1px; }
-.crop-tr { top: 12px; right: 12px; border-width: 1px 1px 0 0; }
-.crop-bl { bottom: 12px; left: 12px; border-width: 0 0 1px 1px; }
-.crop-br { bottom: 12px; right: 12px; border-width: 0 1px 1px 0; }
+
+.crop-tl {
+  top: 12px;
+  left: 12px;
+  border-width: 1px 0 0 1px;
+}
+
+.crop-tr {
+  top: 12px;
+  right: 12px;
+  border-width: 1px 1px 0 0;
+}
+
+.crop-bl {
+  bottom: 12px;
+  left: 12px;
+  border-width: 0 0 1px 1px;
+}
+
+.crop-br {
+  bottom: 12px;
+  right: 12px;
+  border-width: 0 1px 1px 0;
+}
 
 .folio-bar {
   display: flex;
@@ -150,6 +190,44 @@ button {
   margin-bottom: 1.5rem;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.theme-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper-tint);
+  overflow: hidden;
+}
+
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 0.48rem 0.65rem;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.theme-btn:hover {
+  color: var(--ink);
+}
+
+.theme-btn.is-active {
+  background: var(--ink);
+  color: var(--paper);
+}
+
 .pdf-btn {
   flex-shrink: 0;
   display: inline-flex;
@@ -160,7 +238,7 @@ button {
   font-weight: 500;
   color: var(--ink);
   background: var(--paper-tint);
-  border: 1px solid #D0CEC7;
+  border: 1px solid var(--line);
   border-radius: 5px;
   padding: 0.5rem 0.9rem;
   transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
@@ -464,7 +542,7 @@ button {
     justify-content: space-between;
     gap: 1rem;
     padding: 0.75rem 1.25rem;
-    background: rgba(255, 255, 255, 0.96);
+    background: var(--bar-bg);
     backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--line);
   }
@@ -482,11 +560,27 @@ button {
     gap: 0.5rem;
   }
 
+  .mobile-theme-btn {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    padding: 0.38rem 0.52rem;
+    color: var(--muted);
+    min-height: 34px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  .mobile-theme-btn.is-active {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
   .mobile-top-pdf,
   .menu-toggle {
     font-family: var(--font-mono);
     font-size: 0.74rem;
-    padding: 0.42rem 0.75rem;
+    padding: 0.42rem 0.7rem;
     border: 1px solid var(--line);
     border-radius: 5px;
     background: var(--paper-tint);
@@ -545,7 +639,8 @@ button {
     padding: 0;
   }
 
-  .pdf-btn {
+  .pdf-btn,
+  .header-actions {
     display: none;
   }
 
@@ -632,6 +727,7 @@ button {
   body {
     padding: 0;
     background: #FFFFFF;
+    color: #1A1A1A;
   }
 
   .workspace {
@@ -642,6 +738,7 @@ button {
   .sidebar,
   .mobile-bar,
   .mobile-drawer,
+  .header-actions,
   .copy-pill,
   .back-top,
   .crop,
@@ -652,5 +749,6 @@ button {
   .sheet {
     padding: 0;
     box-shadow: none;
+    background: #FFFFFF;
   }
 }
