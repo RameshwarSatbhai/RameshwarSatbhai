@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rameshwar Vitthal Satbhai — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Mobile / Tablet Top Bar -->
+  <header class="mobile-bar">
+    <a class="mobile-brand" href="#">Rameshwar Satbhai</a>
+    <div class="mobile-bar-actions">
+      <a class="mobile-top-pdf" href="RameshwarVitthalSatbhaiResume.pdf" download>PDF ↓</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">
+        Menu
+      </button>
+    </div>
+  </header>
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile section navigation">
+    <a href="#objective"><span>Objective</span><span>01</span></a>
+    <a href="#experience"><span>Experience</span><span>02</span></a>
+    <a href="#projects"><span>Projects</span><span>03</span></a>
+    <a href="#skills"><span>Skills</span><span>04</span></a>
+    <a href="#education"><span>Education</span><span>05</span></a>
+  </nav>
+
+  <div class="workspace">
+    <!-- Sticky Left Section Index (Desktop) -->
+    <aside class="sidebar" aria-label="CV sections">
+      <nav class="side-nav">
+        <a href="#objective" class="is-active"><span>Objective</span><span>01</span></a>
+        <a href="#experience"><span>Experience</span><span>02</span></a>
+        <a href="#projects"><span>Projects</span><span>03</span></a>
+        <a href="#skills"><span>Skills</span><span>04</span></a>
+        <a href="#education"><span>Education</span><span>05</span></a>
+      </nav>
+    </aside>
+
+    <!-- Main A4 CV Sheet -->
+    <main class="sheet">
+      <span class="crop crop-tl" aria-hidden="true"></span>
+      <span class="crop crop-tr" aria-hidden="true"></span>
+      <span class="crop crop-bl" aria-hidden="true"></span>
+      <span class="crop crop-br" aria-hidden="true"></span>
+
+      <div class="folio-bar">
+        <span>FOLIO // CV-2026</span>
+        <span>CHH. SAMBHAJINAGAR, INDIA</span>
+      </div>
+
+      <header class="cv-header">
+        <div>
+          <h1 class="name">RAMESHWAR VITTHAL SATBHAI</h1>
+          <p class="role-subtitle">Full-Stack &amp; Backend Developer</p>
+          <div class="contact-row">
+            <a href="mailto:rameshwar.satbhai17@gmail.com">rameshwar.satbhai17@gmail.com</a>
+            <button class="copy-pill" id="copy-email" type="button">Copy</button>
+            <span class="contact-sep" aria-hidden="true">·</span>
+            <a href="tel:+919112090603">+91 9112090603</a>
+            <span class="contact-sep" aria-hidden="true">·</span>
+            <a href="https://github.com/RameshwarSatbhai" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <span class="contact-sep" aria-hidden="true">·</span>
+            <span>Chh. Sambhajinagar, India</span>
+          </div>
+        </div>
+
+        <a class="pdf-btn" href="RameshwarVitthalSatbhaiResume.pdf" download>
+          <span>Download PDF ↓</span>
+        </a>
+      </header>
+
+      <!-- 01 / Objective -->
+      <section id="objective" class="cv-section">
+        <div class="section-rail">
+          <span class="section-num">01</span>
+          <h2 class="section-heading">Objective</h2>
+        </div>
+        <p class="summary-text">
+          Computer Science and Engineering graduate with a CGPA of 8.5 and hands-on experience
+          developing backend applications. Experienced in applying Object-Oriented Programming
+          principles, implementing business logic, designing RESTful APIs, and performing database
+          operations. Proficient in Data Structures and Algorithms, with practical experience in
+          Java multithreading, concurrency, and full-stack web application development.
+        </p>
+      </section>
+
+      <!-- 02 / Experience -->
+      <section id="experience" class="cv-section">
+        <div class="section-rail">
+          <span class="section-num">02</span>
+          <h2 class="section-heading">Experience</h2>
+        </div>
+
+        <article>
+          <div class="entry-header">
+            <h3 class="entry-title-serif">Software Developer Intern</h3>
+            <span class="entry-dates">Jan 2026 – June 2026</span>
+          </div>
+          <div class="entry-org">Indian Internet Solutions Pvt. Ltd · Chh. Sambhajinagar</div>
+          <ul class="bullet-list">
+            <li>Developed a professional asset management system to track assets across the organization.</li>
+            <li>Built RESTful APIs using Java and Spring Boot, integrated with SQL Server (SSMS).</li>
+            <li>Built a basic client-server messaging prototype in Python using TCP sockets to learn network fundamentals.</li>
+            <li>Handled full development lifecycle: requirements gathering, database design, development, and testing.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 03 / Projects -->
+      <section id="projects" class="cv-section">
+        <div class="section-rail">
+          <span class="section-num">03</span>
+          <h2 class="section-heading">Projects</h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-row" data-stack="java">
+            <div class="project-header">
+              <h3 class="project-name">Asset Management System</h3>
+              <span class="entry-dates">Jan 2026</span>
+            </div>
+            <div class="project-meta-strip">
+              <span class="project-stack">Spring Boot · Spring Data JPA · SQL Server · React · Redux Toolkit</span>
+            </div>
+            <ul class="bullet-list">
+              <li>
+                Engineered an end-to-end internal platform to centralize hardware and software
+                asset tracking across Asset Register, Movement, Records, and Report Management modules.
+              </li>
+              <li>
+                Architected a clean Spring Boot and Spring MVC backend separating controllers,
+                business services, and repositories for reliable API maintenance and testing.
+              </li>
+              <li>
+                Integrated SQL Server via Spring Data JPA and Hibernate, executing stored
+                procedures and mapping query results into structured DTO responses.
+              </li>
+              <li>
+                Built a responsive React and Redux Toolkit interface featuring protected routes,
+                role-based access screens, and real-time inventory filtering.
+              </li>
+            </ul>
+          </article>
+
+          <article class="project-row" data-stack="mern">
+            <div class="project-header">
+              <h3 class="project-name">MedGrid: Hospital Bed Availability Management System</h3>
+              <div class="project-right">
+                <span class="project-links">
+                  <a href="https://medgrid-frontend-three.vercel.app/" target="_blank" rel="noreferrer">Live ↗</a>
+                  <span class="contact-sep" aria-hidden="true">·</span>
+                  <a href="https://github.com/RameshwarSatbhai/MedGrid" target="_blank" rel="noreferrer">GitHub ↗</a>
+                </span>
+                <span class="entry-dates">Oct 2025</span>
+              </div>
+            </div>
+            <div class="project-meta-strip">
+              <span class="project-stack">MongoDB · Express.js · React · Node.js</span>
+            </div>
+            <ul class="bullet-list">
+              <li>
+                Developed a bed tracking system to display department-wise bed availability,
+                occupancy, admissions, and discharges.
+              </li>
+              <li>
+                Designed RESTful APIs using Node.js and Express.js for bed management, patient
+                records, departments, and billing.
+              </li>
+              <li>
+                Integrated MongoDB to model and manage data for users, departments, beds,
+                patients, and billing records.
+              </li>
+              <li>
+                Implemented JWT-based authentication and role-based access control (RBAC) to
+                secure API endpoints.
+              </li>
+              <li>
+                Integrated Socket.io for real-time synchronization of bed availability, admissions,
+                discharges, and billing changes.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04 / Skills -->
+      <section id="skills" class="cv-section">
+        <div class="section-rail">
+          <span class="section-num">04</span>
+          <h2 class="section-heading">Skills</h2>
+        </div>
+
+        <div class="skills-table">
+          <div class="skill-label">Languages</div>
+          <div class="skill-values">
+            <span class="skill-chip">C/C++</span>,
+            <span class="skill-chip">Python</span>,
+            <span class="skill-chip" data-tags="mern">JavaScript</span>,
+            <span class="skill-chip" data-tags="java">Java</span>
+          </div>
+
+          <div class="skill-label">Frontend</div>
+          <div class="skill-values">
+            <span class="skill-chip">HTML</span>,
+            <span class="skill-chip">CSS</span>,
+            <span class="skill-chip">Tailwind CSS</span>,
+            <span class="skill-chip" data-tags="java mern">React</span>,
+            <span class="skill-chip" data-tags="java">Redux Toolkit</span>
+          </div>
+
+          <div class="skill-label">Backend</div>
+          <div class="skill-values">
+            <span class="skill-chip" data-tags="java mern">REST APIs</span>,
+            <span class="skill-chip" data-tags="mern">Node.js</span>,
+            <span class="skill-chip" data-tags="mern">Express.js</span>,
+            <span class="skill-chip" data-tags="java">Spring MVC</span>,
+            <span class="skill-chip" data-tags="java">Spring Data JPA</span>,
+            <span class="skill-chip" data-tags="java">Hibernate</span>,
+            <span class="skill-chip" data-tags="java">Spring Boot</span>,
+            <span class="skill-chip" data-tags="java">Spring Security</span>,
+            <span class="skill-chip" data-tags="java">Microservices</span>,
+            <span class="skill-chip" data-tags="java">Kafka</span>
+          </div>
+
+          <div class="skill-label">Databases</div>
+          <div class="skill-values">
+            <span class="skill-chip" data-tags="java">SQL Server</span>,
+            <span class="skill-chip" data-tags="mern">MongoDB</span>
+          </div>
+
+          <div class="skill-label">Tools</div>
+          <div class="skill-values">
+            <span class="skill-chip">Git</span>,
+            <span class="skill-chip">GitHub</span>,
+            <span class="skill-chip" data-tags="java mern">Postman</span>,
+            <span class="skill-chip" data-tags="java">Maven</span>,
+            <span class="skill-chip" data-tags="java">IIS</span>,
+            <span class="skill-chip">Docker</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 / Education -->
+      <section id="education" class="cv-section">
+        <div class="section-rail">
+          <span class="section-num">05</span>
+          <h2 class="section-heading">Education</h2>
+        </div>
+
+        <div class="edu-list">
+          <div>
+            <div class="entry-header">
+              <h3 class="entry-title-serif">MIT College of Engineering, Chh. Sambhajinagar</h3>
+              <span class="entry-dates">2026</span>
+            </div>
+            <div class="edu-meta">
+              B. Tech in Computer Science and Engineering · <span class="edu-score">CGPA: 8.5</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="entry-header">
+              <h3 class="entry-title-serif">Sant Rangnath Maharaj College Wagrul, Jalna</h3>
+              <span class="entry-dates">2022</span>
+            </div>
+            <div class="edu-meta">
+              Higher Secondary Certificate (HSC) · <span class="edu-score">81%</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="entry-header">
+              <h3 class="entry-title-serif">Swami Vivekanand School, Deoulgaon Raja</h3>
+              <span class="entry-dates">2020</span>
+            </div>
+            <div class="edu-meta">
+              Secondary School Certificate (SSC) · <span class="edu-score">91%</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="cv-footer">
+        <span>Rameshwar Vitthal Satbhai · Chh. Sambhajinagar</span>
+        <a class="back-top" href="#">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Mobile Floating PDF Button -->
+  <a class="mobile-pdf-btn" href="RameshwarVitthalSatbhaiResume.pdf" download>Download PDF ↓</a>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById("menu-toggle");
+    const mobileDrawer = document.getElementById("mobile-drawer");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mobileDrawer.classList.toggle("is-open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "Close" : "Menu";
+    });
+
+    mobileDrawer.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileDrawer.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "Menu";
+      });
+    });
+
+    // Copy email
+    const copyBtn = document.getElementById("copy-email");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("rameshwar.satbhai17@gmail.com");
+        copyBtn.textContent = "Copied ✓";
+        setTimeout(() => (copyBtn.textContent = "Copy"), 1800);
+      } catch {
+        copyBtn.textContent = "Ready";
+      }
+    });
+
+    // Active section highlight in sidebar nav
+    const navLinks = document.querySelectorAll(".side-nav a");
+    const sectionIds = ["objective", "experience", "projects", "skills", "education"];
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((link) => {
+              link.classList.toggle("is-active", link.getAttribute("href") === `#${entry.target.id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: "-25% 0px -60% 0px" }
+    );
+
+    sectionIds.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+  </script>
+</body>
+</html>
